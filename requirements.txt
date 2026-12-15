@@ -1,6 +1,6 @@
 pandas
 streamlit
 streamlit-option-menu
-streamlit-shadcn-ui
+streamlit-shadcn-ui==0.1.19
 plotly
 pillow
