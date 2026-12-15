@@ -1,5 +1,6 @@
 pandas
 streamlit
 streamlit-option-menu
+streamlit-shadcn-ui
 plotly
 pillow
